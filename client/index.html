@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>client</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              'sigma-dark': '#353a40',   /* Tu color principal (Fondos de menú, botones) */
+              'sigma-hover': '#24272b',  /* Un tono más oscuro para el hover del botón */
+              'sigma-muted': '#6b7280',  /* Gris suave para textos secundarios e inputs */
+              'sigma-light': '#f9fafb',  /* Gris ultra claro para el fondo de la pantalla */
+            }
+          }
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
